@@ -13,7 +13,6 @@ Model describes users credentials for login and list of accounts
 3. password - string, not empty
 
 4. created_at - timestamp
-
 5. update_ad - timestamp
 
 
