@@ -109,9 +109,9 @@ Model describes venue account
 21. dress_code - string, optional
 22. has_vr - boolean, optional
 23. audio_description - string, optional
-24. lighting_description - string, optional
-25. stage_description - string, optional
-
+24. __lighting_description - string, optional
+25. __stage_description - string, optional
+26. __emails - array of objects, each object has two fields: __name - string, optional and __email - string, optional
 
 ## Fields for body of update methods
 
