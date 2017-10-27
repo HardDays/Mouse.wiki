@@ -6,7 +6,7 @@ Model describes user parameters for login and list of accounts
 
 ## Fields for body of create methods
 
-1. email - string, not empty
+1. __email__ - string, not empty
 2. password - string, not empty
 3. password_confirmation - string, optional
 
