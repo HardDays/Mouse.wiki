@@ -209,21 +209,35 @@ Extended fields:
 24. _lighting_description_ - string
 25. _stage_description_ - string
 26. _emails_ - array of objects, each object has two fields: 
+
 _name_ - string,
+
 _email_ - string
+
 27. _office_hours_ - array of objects, each object has 3 fields: 
+
 _begin_time_ - time in format "hh:mm"
+
 _end_time_ - time in format "hh:mm"
+
 _day_ - string, could be "Sunday", "Monday", "Tuesday", ...
 28. _operating_hours_ - array of objects, each object has 3 fields: 
+
 _begin_time_ - time in format "hh:mm"
+
 _end_time_ - time in format "hh:mm"
+
 _day_ - string, could be "Sunday", "Monday", "Tuesday", ...
 29. _dates_ - array of objects, each object has 5 fields: 
+
 _begin_date_ - date in format "dd.mm.yyyy"
+
 _end_date_ - date in format "dd.mm.yyy"
+
 _is_available_ - boolean
+
 _price_ - integer
+
 _booking_notice_ - string, could be "same_day", "one_day", "two_seven_days"
 
 
