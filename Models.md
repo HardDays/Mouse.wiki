@@ -210,36 +210,79 @@ Extended fields:
 25. _stage_description_ - string
 26. _emails_ - array of objects, each object has two fields: 
 
-_name_ - string,
+_name_ - string;
 
 _email_ - string
 
 27. _office_hours_ - array of objects, each object has 3 fields: 
 
-_begin_time_ - time in format "hh:mm"
+_begin_time_ - time in format "hh:mm";
 
-_end_time_ - time in format "hh:mm"
+_end_time_ - time in format "hh:mm";
 
 _day_ - string, could be "Sunday", "Monday", "Tuesday", ...
 28. _operating_hours_ - array of objects, each object has 3 fields: 
 
-_begin_time_ - time in format "hh:mm"
+_begin_time_ - time in format "hh:mm";
 
-_end_time_ - time in format "hh:mm"
+_end_time_ - time in format "hh:mm";
 
 _day_ - string, could be "Sunday", "Monday", "Tuesday", ...
 29. _dates_ - array of objects, each object has 5 fields: 
 
-_begin_date_ - date in format "dd.mm.yyyy"
+_begin_date_ - date in format "dd.mm.yyyy";
 
-_end_date_ - date in format "dd.mm.yyy"
+_end_date_ - date in format "dd.mm.yyy";
 
-_is_available_ - boolean
+_is_available_ - boolean;
 
-_price_ - integer
+_price_ - integer;
 
 _booking_notice_ - string, could be "same_day", "one_day", "two_seven_days"
 
+# Fan account
+
+## Description
+
+Model describes artist account 
+
+## Fields for body of create methods
+
+1. _user_name_ - string
+2. _display_name_ - string
+3. _phone_ - string
+4. _image_ - string, base64 of image
+5. _account_type_ - string, equals to "artist"
+6. _about_ - string
+7. _genres_ - array of strings, each string could be: "rock", "pop", "jazz", "rap", ... to be done 
+
+## Fields for body of update methods
+
+1. _user_name_ - string
+2. _display_name_ - string
+3. _phone_ - string
+4. _image_ - string, base64 of image
+5. _about_ - string
+6. _genres_ - array of strings, each string could be: "rock", "pop", "jazz", "rap", ... to be done 
+
+
+## Fields retrieved by get methods
+
+Base fields:
+
+1. _id_ - integer
+2. _user_name_ - string
+3. _display_name_ - string
+4. _phone_ - string
+5. _image_id_ - integer
+6. _account_type_ - string, equals to "artist"
+7. _created_at_ - timestamp
+8. _updated_at_ - timestamp
+
+Extended fields:
+
+9. _about_ - string
+10. _genres_ - array of strings, each string could be: "rock", "pop", "jazz", "rap", ... to be done 
 
 
 
