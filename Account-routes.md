@@ -10,9 +10,9 @@ Retrieve list of accounts
 GET
 
 ## Parameters
-* extended - boolean, need extended info or not
-* limit - integer
-* offset - integer
+* _extended_ - boolean, need extended info or not
+* _limit_ - integer
+* _offset_ - integer
 
 ## Headers
 * Content-type: application/json
@@ -26,7 +26,7 @@ Empty
 # Get account
 
 ## Description
-Retrieve list of my accounts
+Retrieve account by id
 
 ## Route
 /accounts/<account_id>
@@ -73,6 +73,32 @@ Account object for create method
 * 422 - Unprocessable entity, body: Error object
 * 401 - Unauthorized
 
+# Update account
+
+## Description
+Updates existing account
+
+## Route
+/accounts/<account_id>
+
+## Method type
+PUT
+
+## Parameters
+No parameters
+
+## Headers
+* Content-type: application/json
+* Authorization: token
+
+## Body
+Account object for update method
+
+## Result
+* 200 - Ok, body: Account object for get method
+* 422 - Unprocessable entity, body: Error object
+* 401 - Unauthorized
+
 # Get my accounts
 
 ## Description
@@ -85,7 +111,7 @@ Retrieve list of my accounts
 GET
 
 ## Parameters
-* extended - boolean, need extended info or not
+* _extended_ - boolean, need extended info or not
 
 ## Headers
 * Content-type: application/json
@@ -97,5 +123,109 @@ Empty
 ## Result
 * 200 - Ok, body: list of Account objects for get method
 
+# Get followers of Account
 
+## Description
+Retrieve list of followers
+
+## Route
+/accounts/followers/<account_id>
+
+## Method type
+GET
+
+## Parameters
+* _offset_ - integer
+* _limit_ - integer
+
+## Headers
+* Content-type: application/json
+
+## Body
+Empty
+
+## Result
+* 200 - Ok, body with two fields: 
+1. _followers_ - array of Account objects for get method
+2. _total_count_ - integer, total number of followers
+* 404 - Not found
+
+# Follow
+
+## Description
+Subscribe for account
+
+## Route
+/accounts/follow/<account_id>
+
+## Method type
+POST
+
+## Parameters
+* _account_id_ - integer, id of my account
+
+## Headers
+* Content-type: application/json
+* Authorization: token
+
+## Body
+Empty
+
+## Result
+* 200 - Ok
+* 401 - Unauthorized
+* 404 - Not found
+
+# Get following by Account
+
+## Description
+Retrieve list of followers
+
+## Route
+/accounts/following/<account_id>
+
+## Method type
+GET
+
+## Parameters
+* _offset_ - integer
+* _limit_ - integer
+
+## Headers
+* Content-type: application/json
+
+## Body
+Empty
+
+## Result
+* 200 - Ok, body with two fields: 
+1. _following_ - array of Account objects for get method
+2. _total_count_ - integer, total number of followers
+* 404 - Not found
+
+# Unfollow
+
+## Description
+Unubscribe from account
+
+## Route
+/accounts/unfollow/<account_id>
+
+## Method type
+DELETE
+
+## Parameters
+* _account_id_ - integer, id of my account
+
+## Headers
+* Content-type: application/json
+* Authorization: token
+
+## Body
+Empty
+
+## Result
+* 200 - Ok
+* 401 - Unauthorized
+* 404 - Not found
 
