@@ -229,3 +229,55 @@ Empty
 * 401 - Unauthorized
 * 404 - Not found
 
+# Get images of Account
+
+## Description
+Retrieve list of images
+
+## Route
+/accounts/images/<account_id>
+
+## Method type
+GET
+
+## Parameters
+* _offset_ - integer
+* _limit_ - integer
+
+## Headers
+* Content-type: application/json
+
+## Body
+Empty
+
+## Result
+* 200 - Ok, body with two fields: 
+1. _images_ - array of integers with ids of images
+2. _total_count_ - integer, total number of images
+* 404 - Not found
+
+# Upload image to Account
+
+## Description
+Upload image to Account
+
+## Route
+/accounts/images/<account_id>
+
+## Method type
+POST
+
+## Parameters
+No parameters
+
+## Headers
+* Content-type: application/json
+* Authorization: token
+
+## Body
+Image body for create methods
+
+## Result
+* 200 - Ok
+* 401 - Unauthorized
+* 404 - Not found
