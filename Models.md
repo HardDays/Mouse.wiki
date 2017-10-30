@@ -9,6 +9,22 @@ Used for authorize users, passed in "Authorization" in request
 ## Fields returned after authorization
 1. _token_ - string, not empty
 
+# Image
+
+## Description
+
+Image object 
+
+## Fields for create methods
+1. _image_ - string, not empty, base64 of image
+
+## Fields for get methods
+
+1. _id_ - integer, id of image
+2. _base64_ - string, base64 of image
+3. _created_at_ - timestamp
+4. _updated_at_ - timestamp
+
 # User 
 
 ## Description
