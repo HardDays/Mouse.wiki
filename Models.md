@@ -74,7 +74,7 @@ Base fields:
 
 Extended fields:
 
-9. _bio - string
+9. _bio_ - string
 10. _address_ - string
 11. _lat_ - float
 12. _lng_ - float
