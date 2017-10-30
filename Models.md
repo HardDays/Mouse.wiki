@@ -4,7 +4,7 @@ All models are JSON objects
 
 ## Description
 
-Model describes user parameters for login and list of accounts
+Model contains user parameters for login and list of accounts
 
 ## Fields for body of create methods
 
