@@ -49,7 +49,7 @@ JSON object with one parameters:
 * 200 - Ok, body: Token object
 * 401 - Unauthorized
 
-# Authorize by google credentials
+# Authorize by twitter credentials
 
 ## Description
 Authorize by twitter
