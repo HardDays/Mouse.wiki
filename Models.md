@@ -1,3 +1,5 @@
+All models are JSON objects
+
 # User 
 
 ## Description
