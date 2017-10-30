@@ -28,24 +28,49 @@ User object for create method
 Retrives User object of authorized user
 
 ## Route
-/users
+/users/me
 
 ## Method type
-POST
+GET
 
 ## Parameters
 No parameters
 
 ## Headers
 * Content-type: application/json
+* Authorization: token
 
 ## Body
-User object for create method
+Empty
 
 ## Result
 * 200 - Ok, body: User object for get method
-* 422 - Unprocessable error, body: Error object
+* 403 - Unauthorized
 
+# Update Me
+
+## Description
+Retrives User object of authorized user
+
+## Route
+/users/me
+
+## Method type
+PUT
+
+## Parameters
+No parameters
+
+## Headers
+* Content-type: application/json
+* Authorization: token
+
+## Body
+User object for update methods
+
+## Result
+* 200 - Ok, body: User object for get method
+* 403 - Unauthorized
 
 
 
