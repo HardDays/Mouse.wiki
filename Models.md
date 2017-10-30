@@ -1,5 +1,14 @@
 All models are JSON objects
 
+# Token
+
+## Description
+
+Used for authorize users, passed in "Authorization" in request
+
+## Fields returned after authorization
+1. _token_ - string, not empty
+
 # User 
 
 ## Description
