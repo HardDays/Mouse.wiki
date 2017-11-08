@@ -256,7 +256,7 @@ _is_available_ - boolean;
 _price_ - integer;
 _booking_notice_ - string, could be "same_day", "one_day", "two_seven_days"
 
-# Fan account
+# Artist account
 
 ## Description
 
