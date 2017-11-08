@@ -112,6 +112,10 @@
 
     "updated_at": "2017-10-31T10:22:12.369Z",
 
+    "followers_count", 0,
+
+    "following_count": 0,
+
     "description": null,
 
     "phone": null,
@@ -289,6 +293,10 @@
 
     "updated_at": "2017-10-31T10:22:12.369Z",
 
+    "followers_count", 0,
+
+    "following_count": 0,
+
     "description": null,
 
     "phone": null,
@@ -405,6 +413,10 @@
     "created_at": "2017-10-31T10:24:47.850Z",
 
     "updated_at": "2017-10-31T10:24:47.905Z",
+
+    "followers_count", 0,
+
+    "following_count": 0,
 
     "user_name": "useruser1",
 
