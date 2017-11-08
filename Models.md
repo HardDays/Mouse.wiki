@@ -96,6 +96,8 @@ Base fields:
 6. _account_type_ - string, equals to "fan"
 7. _created_at_ - timestamp
 8. _updated_at_ - timestamp
+9. _followers_count_ - integer
+10. _following_count_ - integer
 
 Extended fields:
 
@@ -212,6 +214,8 @@ Base fields:
 6. _account_type_ - string, equals to "venue"
 7. _created_at_ - timestamp
 8. _updated_at_ - timestamp
+9. _followers_count_ - integer
+10. _following_count_ - integer
 
 Extended fields:
 
@@ -294,6 +298,8 @@ Base fields:
 6. _account_type_ - string, equals to "artist"
 7. _created_at_ - timestamp
 8. _updated_at_ - timestamp
+9. _followers_count_ - integer
+10. _following_count_ - integer
 
 Extended fields:
 
