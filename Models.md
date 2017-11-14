@@ -24,6 +24,7 @@ Possible errors:
 6. _NOT_MATCHED_ - sent values not matched (passwords, etc)
 
 Example: if user input email that already used and short password, the body will be:
+
 {
 
    "email": ["ALREADY_TAKEN"],
