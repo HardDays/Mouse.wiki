@@ -10,20 +10,18 @@ Object returned in body in case of error or incorrect input
 
 Fields are wrong names of models that yields error:
 
-1. _field1_ - list of errors
-2. _field2_ - list of errors
-...
-3. _fieldn_ - list of errors
+1. _field_1_ - list of errors
+2. _field_2_ - list of errors
+3. _field_n_ - list of errors
 
 Possible errors:
 
-_EMPTY_FIELD_ - value should be not null
-_TOO_SHORT_ - small length
-_TOO_LONG_ - too long
-_INVALID_ - not valid
-_ALREADY_TAKEN_ - value already exists
-_NOT_MATCHED_ - sent values not matched (passwords, etc)
-
+1. _EMPTY_FIELD_ - value should be not null
+2. _TOO_SHORT_ - small length
+3. _TOO_LONG_ - too long
+4. _INVALID_ - not valid
+5. _ALREADY_TAKEN_ - value already exists
+6. _NOT_MATCHED_ - sent values not matched (passwords, etc)
 
 Example: if user input email that already used and short password, the body will be:
 {
