@@ -1,5 +1,40 @@
 All models are JSON objects
 
+# Error
+
+## Description
+
+Object returned in body in case of error or incorrect input
+
+## Fields
+
+Fields are wrong names of models that yields error:
+
+1. _field1_ - list of errors
+2. _field2_ - list of errors
+...
+3. _fieldn_ - list of errors
+
+Possible errors:
+
+_EMPTY_FIELD_ - value should be not null
+_TOO_SHORT_ - small length
+_TOO_LONG_ - too long
+_INVALID_ - not valid
+_ALREADY_TAKEN_ - value already exists
+_NOT_MATCHED_ - sent values not matched (passwords, etc)
+
+
+Example: if user input email that already used and short password, the body will be:
+{
+
+   "email": ["ALREADY_TAKEN"],
+
+   "password": ["TOO_SHORT"]
+
+}
+
+
 # Token
 
 ## Description
@@ -242,16 +277,13 @@ Extended fields:
 26. _emails_ - array of objects, each object has two fields: 
 _name_ - string;
 _email_ - string
-
 27. _office_hours_ - array of objects, each object has 3 fields: 
 _begin_time_ - time in format "hh:mm";
 _end_time_ - time in format "hh:mm";
-
 _day_ - string, could be "Sunday", "Monday", "Tuesday", ...
 28. _operating_hours_ - array of objects, each object has 3 fields: 
 _begin_time_ - time in format "hh:mm";
 _end_time_ - time in format "hh:mm";
-
 _day_ - string, could be "Sunday", "Monday", "Tuesday", ...
 29. _dates_ - array of objects, each object has 5 fields: 
 _begin_date_ - date in format "dd.mm.yyyy";
