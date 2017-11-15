@@ -86,6 +86,7 @@ Model contains user parameters for login and list of accounts
 4. _twitter_id_ - string (could be deleted soon)
 5. _created_at_ - timestamp
 6. _updated_at_ - timestamp
+7. _is_phone_validated_ - boolean
 
 # Fan account
 
