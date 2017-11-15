@@ -41,7 +41,7 @@ No parameters
 
 ## Body
 1. _id_ - user id, integer
-2. _code_ - code from SMS, string (NO ITS "000000" BECAUSE WE HAVE NO PHONE VALIDATION YET)
+2. _code_ - code from SMS, string (NO ITS "0000" BECAUSE WE HAVE NO PHONE VALIDATION YET)
 
 ## Result
 * 200 - Ok, body: User object for get method
