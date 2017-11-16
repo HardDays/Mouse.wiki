@@ -22,30 +22,6 @@ User object for create method
 * 200 - Ok, body: User object for get method
 * 422 - Unprocessable error, body: Error object
 
-# Create User
-
-## Description
-Creates user credential for login
-
-## Route
-/users/validate_phone
-
-## Method type
-POST
-
-## Parameters
-No parameters
-
-## Headers
-* Content-type: application/json
-
-## Body
-1. _id_ - user id, integer
-2. _code_ - code from SMS, string (NO ITS "0000" BECAUSE WE HAVE NO PHONE VALIDATION YET)
-
-## Result
-* 200 - Ok, body: User object for get method
-* 422 - Unprocessable error, body: Error object
 
 # Get Me
 
