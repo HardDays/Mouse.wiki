@@ -17,7 +17,8 @@ No parameters
 
 ## Body
 JSON object with two parameters:
-* _user_name_ - string
+* _user_name_ - string (could be only user_name or email)
+* _email_ - string (could be only user_name or email)
 * _password_ - password
 
 ## Result
