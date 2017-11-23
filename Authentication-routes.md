@@ -1,7 +1,7 @@
 # Authorize by email and password
 
 ## Description
-Authorize by email and password
+Authorize by username and password
 
 ## Route
 /auth/login
@@ -17,7 +17,7 @@ No parameters
 
 ## Body
 JSON object with two parameters:
-* _email_ - string
+* _user_name_ - string
 * _password_ - password
 
 ## Result
