@@ -70,7 +70,7 @@ Model contains user parameters for login and list of accounts
 1. _email_ - string, not empty
 2. _password_ - string, not empty
 3. _password_confirmation_ - string, optional
-4. _register_phone_ - string, not empty
+4. _register_phone_ - string, optional
 
 ## Fields for body of update methods
 
@@ -89,6 +89,7 @@ Model contains user parameters for login and list of accounts
 6. _updated_at_ - timestamp
 7. _is_phone_validated_ - boolean
 8. _register_phone_ - string
+9. _token_ - string, return only after creation
 
 # Fan account
 
