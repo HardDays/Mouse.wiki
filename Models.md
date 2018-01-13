@@ -33,6 +33,60 @@ Example: if user input email that already used and short password, the body will
 
 }
 
+# Event
+
+## Description
+
+Model contains event
+
+## Fields retrieved by get methods
+
+Base fields:
+
+1. _id_ - integer
+2. _name_ - string
+3. _tagline_ - string 
+4. _description_ - string 
+5. _created_at_ - timestamp
+6. _updated_at_ - timestamp
+7. _funding_from_ - timestamp
+8. _funding_to_ - timestamp
+9. _funding_goal_ - string
+10. _date_ - timestamp
+11. _backers_ - array of integers
+12. _founded_ - integer, total price
+
+Extended fields:
+
+13. _collaborators_ - array of accounts
+14. _genres_ - array of strings
+15. _artist_ - artist model
+16. _venue_ - venue model
+17. _tickets_ - array of json object with _name_ and _type_ of ticket
+
+Analytics fields:
+
+13. _location_ - string
+14. _likes_ - integer
+
+# Ticket
+
+## Description
+
+Model contains ticket
+
+## Fields retrieved by get methods
+
+1. _id_ - integer
+2. _name_ - string
+3. _price_ - integer
+4. _count_ - integer
+5. _created_at_ - timestamp
+6. _updated_at_ - timestamp
+7. _is_special_ - boolean
+8. _event_id_ - integer
+9. _type_ - string
+10. _category_ - string
 
 # Token
 
