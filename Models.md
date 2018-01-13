@@ -54,7 +54,7 @@ Base fields:
 9. _funding_goal_ - string
 10. _date_ - timestamp
 11. _backers_ - array of integers
-12. _founded_ - integer, total price
+12. _funded_ - integer, total price
 
 Extended fields:
 
