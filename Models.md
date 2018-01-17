@@ -451,7 +451,7 @@ Model contains comments for event
 
 1. _id_ - integer
 2. _event_id_ - integer
-3. _fan_id_ - object of fan account with only _id_, _name_ and _image_id_
+3. _fan_id_ - fan object
 4. _text_ - string
 
 
