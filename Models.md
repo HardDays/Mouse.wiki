@@ -33,85 +33,30 @@ Example: if user input email that already used and short password, the body will
 
 }
 
-# Event
+# Phone code
+## Description
+
+Model contains phone code parameters
+
+## Fields retrieved by get method
+
+1. _name_ - string (name of the country)
+2. _dial_code_ - string 
+3. _code_ - string 
+
+# Phone validation
 
 ## Description
 
-Model contains event
+Model contains information about is the phone validated
 
-## Fields retrieved by get methods
-
-Base fields:
+## Returning fields
 
 1. _id_ - integer
-2. _name_ - string
-3. _tagline_ - string 
-4. _description_ - string 
-5. _created_at_ - timestamp
-6. _updated_at_ - timestamp
-7. _funding_from_ - timestamp
-8. _funding_to_ - timestamp
-9. _funding_goal_ - string
-10. _date_ - timestamp
-11. _backers_ - array of integers
-12. _funded_ - integer, total price
-
-Extended fields:
-
-13. _collaborators_ - array of accounts
-14. _genres_ - array of strings
-15. _artist_ - artist model
-16. _venue_ - venue model
-17. _tickets_ - array of json object with _name_ and _type_ of ticket
-
-Analytics fields:
-
-13. _location_ - string
-14. _likes_ - integer
-
-# Ticket
-
-## Description
-
-Model contains ticket
-
-## Fields retrieved by get methods
-
-1. _id_ - integer
-2. _name_ - string
-3. _price_ - integer
-4. _count_ - integer
-5. _created_at_ - timestamp
-6. _updated_at_ - timestamp
-7. _is_special_ - boolean
-8. _event_id_ - integer
-9. _type_ - string
-10. _category_ - string
-
-# Token
-
-## Description
-
-Used for authorize users, passed in "Authorization" in request
-
-## Fields returned after authorization
-1. _token_ - string, not empty
-
-# Image
-
-## Description
-
-Image object 
-
-## Fields for create methods
-1. _image_ - string, not empty, base64 of image
-
-## Fields for get methods
-
-1. _id_ - integer, id of image
-2. _base64_ - string, base64 of image
-3. _created_at_ - timestamp
-4. _updated_at_ - timestamp
+2. _phone_ - string 
+3. _is_validated_ - boolean
+4. _created_at_ - timestamp
+5. _updated_at_ - timestamp
 
 # User 
 
@@ -139,11 +84,20 @@ Model contains user parameters for login and list of accounts
 2. _email_ - string
 3. _google_id_ - string (could be deleted soon)
 4. _twitter_id_ - string (could be deleted soon)
-5. _created_at_ - timestamp
-6. _updated_at_ - timestamp
-7. _is_phone_validated_ - boolean
+5. _vk_id_ - string (could be deleted soon)
+6. _created_at_ - timestamp
+7. _updated_at_ - timestamp
 8. _register_phone_ - string
 9. _token_ - string, return only after creation
+
+# Token
+
+## Description
+
+Used for authorize users, passed in "Authorization" in request
+
+## Fields returned after authorization
+1. _token_ - string, not empty
 
 # Fan account
 
@@ -153,16 +107,17 @@ Model describes fan account
 
 ## Fields for body of create methods
 
-1. _user_name_ - string
-2. _display_name_ - string
-3. _phone_ - string
-4. _image_ - string, base64 of image
-5. _account_type_ - string, equals to "fan"
-6. _bio_ - string
-7. _address_ - string
+1. _id_ - integer
+2. _user_name_ - string
+3. _display_name_ - string
+4. _phone_ - string
+5. _image_ - string, base64 of image
+6. _account_type_ - string, equals to "fan"
+7. _bio_ - string
+8. _address_ - string
 8. _lat_ - float
-9. _lng_ - float
-10. _genres_ - array of strings, each string could be: "rock", "pop", "jazz", "rap", ... to be done 
+10. _lng_ - float
+11. _genres_ - array of strings, each string could be: "rock", "pop", "jazz", "rap", (see full list in Genres route) 
 
 ## Fields for body of update methods
 
@@ -174,7 +129,7 @@ Model describes fan account
 6. _address_ - string
 7. _lat_ - float
 8. _lng_ - float
-9. _genres_ - array of strings, each string could be: "rock", "pop", "jazz", "rap", ... to be done 
+9. _genres_ - array of strings, each string could be: "rock", "pop", "jazz", "rap", ... (see full list in Genres route) 
 
 ## Fields retrieved by get methods
 
@@ -197,7 +152,7 @@ Extended fields:
 10. _address_ - string
 11. _lat_ - float
 12. _lng_ - float
-13. _genres_ - array of strings, each string could be: "rock", "pop", "jazz", "rap", ... to be done 
+13. _genres_ - array of strings, each string could be: "rock", "pop", "jazz", "rap", ... (see full list in Genres route) 
 
 # Venue account
 
@@ -363,8 +318,7 @@ Model describes artist account
 4. _image_ - string, base64 of image
 5. _account_type_ - string, equals to "artist"
 6. _about_ - string
-7. _genres_ - array of strings, each string could be: "rock", "pop", "jazz", "rap", ... to be done 
-
+7. _genres_ - array of strings, each string could be: "rock", "pop", "jazz", "rap", ... (see full list in Genres route) 
 ## Fields for body of update methods
 
 1. _user_name_ - string
@@ -372,7 +326,7 @@ Model describes artist account
 3. _phone_ - string
 4. _image_ - string, base64 of image
 5. _about_ - string
-6. _genres_ - array of strings, each string could be: "rock", "pop", "jazz", "rap", ... to be done 
+6. _genres_ - array of strings, each string could be: "rock", "pop", "jazz", "rap", ... (see full list in Genres route) 
 
 
 ## Fields retrieved by get methods
@@ -393,7 +347,111 @@ Base fields:
 Extended fields:
 
 9. _about_ - string
-10. _genres_ - array of strings, each string could be: "rock", "pop", "jazz", "rap", ... to be done 
+10. _genres_ - array of strings, each string could be: "rock", "pop", "jazz", "rap" ... (see full list in Genres route)
 
+# Image
+
+## Description
+
+Image object 
+
+## Fields for create methods
+1. _image_ - string, not empty, base64 of image
+
+## Fields for get methods
+
+1. _id_ - integer, id of image
+2. _base64_ - string, base64 of image
+3. _account_id_ - integer
+4. _created_at_ - timestamp
+5. _updated_at_ - timestamp 
+
+
+# Genre
+
+## Description 
+
+Model conteins genres available in the system
+
+## Fields retrieved by get method
+
+1. string with the name of genre
+
+
+# Event
+
+## Description
+
+Model contains event
+
+## Fields retrieved by create and list methods
+
+Base fields:
+
+1. _id_ - integer
+2. _name_ - string
+3. _tagline_ - string 
+4. _description_ - string 
+5. _created_at_ - timestamp
+6. _updated_at_ - timestamp
+7. _funding_from_ - timestamp
+8. _funding_to_ - timestamp
+9. _funding_goal_ - integer
+10. _creator_id_ - integer
+11. _views_ - integer
+12. _clicks_ - integer
+13. _has_vr_ - boolean
+14. _has_in_person_ - boolean
+15. _date_ - timestamp
+16. _backers_ - array of integers
+17. _funded_ - integer, total price
+
+Extended fields (retrieved by id):
+
+18. _collaborators_ - array of accounts
+19. _genres_ - array of strings
+20. _artist_ - artist model
+21. _venue_ - venue model
+22. _tickets_ - array of json object with _id_, _name_ and _type_ and _category_ of ticket
+
+Analytics fields:
+
+23. _location_ - string
+24. _likes_ - integer
+25. _comments_ - integer
+
+# Ticket
+
+## Description
+
+Model contains ticket
+
+## Fields retrieved by get methods
+
+1. _id_ - integer
+2. _name_ - string
+3. _description_ - string
+4. _price_ - integer
+5. _count_ - integer
+6. _created_at_ - timestamp
+7. _updated_at_ - timestamp
+8. _is_special_ - boolean
+9. _event_id_ - integer
+10. _type_ - string
+11. _category_ - string
+
+
+# Comment
+
+## Description
+
+Model contains comments for event
+
+## Fields retrieved by get methods
+
+1. _id_ - integer
+2. _event_id_ - integer
+3. _fan_id_ - object of fan account with only _id_, _name_ and _image_id_
+4. _text_ - string
 
 
