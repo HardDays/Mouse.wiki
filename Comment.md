@@ -22,5 +22,5 @@ Model contains comments for event
  
 1. _id_ - integer
 2. _event_id_ - integer
-3. _fan_id_ - fan object
+3. _account_id_ - fan object
 4. _text_ - string
