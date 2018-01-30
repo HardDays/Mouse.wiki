@@ -41,22 +41,24 @@ Base fields:
 13. _has_vr_ - boolean
 14. _has_in_person_ - boolean
 15. _date_ - timestamp
-16. _backers_ - array of integers
-17. _funded_ - integer, total price
+16. _comments_available_ - boolean 
+17. _updates_available_ - boolean
+18. _backers_ - array of integers
+19. _funded_ - integer, total price
  
 Extended fields (retrieved by id):
  
-18. _collaborators_ - array of accounts
-19. _genres_ - array of strings
-20. _artist_ - artist model
-21. _venue_ - venue model
-22. _tickets_ - array of json object with _id_, _name_ and _type_ and _category_ of ticket
+20. _collaborators_ - array of accounts
+21. _genres_ - array of strings
+22. _artist_ - artist model
+23. _venue_ - venue model
+24. _tickets_ - array of json object with _id_, _name_ and _type_ and _category_ of ticket
  
 Analytics fields:
  
-23. _location_ - string
-24. _likes_ - integer
-25. _comments_ - integer
+25. _location_ - string
+26. _likes_ - integer
+27. _comments_ - integer
  
 # Ticket
  
