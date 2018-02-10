@@ -42,24 +42,32 @@ Base fields:
 14. _has_in_person_ - boolean
 15. _date_from_ - timestamp
 16. _date_to_ - timestamp
-17. _comments_available_ - boolean 
-18. _updates_available_ - boolean
-19. _backers_ - array of integers
-20. _funded_ - integer, total price
+17. _event_month_ - string from enum [:jan, :feb, :mar, :apr, :may, :jun, :jul, :aug, :sep, :oct, :nov, :dec]
+18. _event_year_ - integer
+19. _event_length - integer (in hours)
+20. _event_time_ - string from enum [:morning, :afternoon, :evening]
+21. _crowdfunding_event_ - boolean
+22. _city_lat_ - float
+23. _city_lng_ - float
+24. _artists_number_ - integer
+25. _comments_available_ - boolean 
+26. _updates_available_ - boolean
+27. _backers_ - integer
+28. _funded_ - integer, total price
  
 Extended fields (retrieved by id):
  
-21. _collaborators_ - array of accounts
-22. _genres_ - array of strings
-23. _artist_ - artist model
-24. _venue_ - array of venue models
-25. _tickets_ - array of json object with _id_, _name_ and _type_ and _category_ of ticket
+29. _collaborators_ - array of accounts
+30. _genres_ - array of strings
+31. _artist_ - artist model
+32. _venue_ - array of venue models
+33. _tickets_ - array of json object with _id_, _name_ and _type_ and _category_ of ticket
  
 Analytics fields:
  
-26. _location_ - string
-27. _likes_ - integer
-28. _comments_ - integer
+34. _location_ - string
+35. _likes_ - integer
+36. _comments_ - integer
 
 # Ticket
  
