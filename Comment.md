@@ -24,3 +24,5 @@ Model contains comments for event
 2. _event_id_ - integer
 3. _account_id_ - fan object
 4. _text_ - string
+5. _created_at_ - datetime
+6. _updated_at_ - datetime
