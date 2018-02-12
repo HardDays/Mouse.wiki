@@ -59,8 +59,8 @@ Extended fields (retrieved by id):
  
 29. _collaborators_ - array of accounts
 30. _genres_ - array of strings
-31. _artist_ - artist model
-32. _venue_ - array of venue models
+31. _artist_ - array of artist_event models (_artist_id_, _status_, _reason_)
+32. _venue_ - array of venue_event models (_venue_id_, _status_, _rental_from_, _rental_to_, _reason_)
 33. _tickets_ - array of json object with _id_, _name_ and _type_ and _category_ of ticket
  
 Analytics fields:
