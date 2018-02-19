@@ -245,6 +245,9 @@ Model describes artist account
 5. _account_type_ - string, equals to "artist"
 6. _about_ - string
 7. _genres_ - array of strings, each string could be: "rock", "pop", "jazz", "rap", ... (see full list in Genres route)
+8. _price_ - integer
+9. _lat_ - float
+10. _lng_ - float
 ## Fields for body of update methods
  
 1. _user_name_ - string
@@ -253,6 +256,9 @@ Model describes artist account
 4. _image_ - string, base64 of image
 5. _about_ - string
 6. _genres_ - array of strings, each string could be: "rock", "pop", "jazz", "rap", ... (see full list in Genres route)
+7. _price_ - integer
+8. _lat_ - float
+9. _lng_ - float
  
  
 ## Fields retrieved by get methods
