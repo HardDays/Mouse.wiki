@@ -280,3 +280,6 @@ Extended fields:
  
 9. _about_ - string
 10. _genres_ - array of strings, each string could be: "rock", "pop", "jazz", "rap" ... (see full list in Genres route)
+11. _price_ - integer
+12. _lat_ - float
+13. _lng_ - float
