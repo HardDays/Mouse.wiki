@@ -246,8 +246,10 @@ Model describes artist account
 6. _about_ - string
 7. _genres_ - array of strings, each string could be: "rock", "pop", "jazz", "rap", ... (see full list in Genres route)
 8. _price_ - integer
-9. _lat_ - float
-10. _lng_ - float
+9. _lat_ - float (MUST be filled for search)
+10. _lng_ - float (MUST be filled for search)
+11. _address_ - string
+
 ## Fields for body of update methods
  
 1. _user_name_ - string
@@ -259,6 +261,7 @@ Model describes artist account
 7. _price_ - integer
 8. _lat_ - float
 9. _lng_ - float
+10. _address_ - string
  
  
 ## Fields retrieved by get methods
@@ -283,3 +286,4 @@ Extended fields:
 11. _price_ - integer
 12. _lat_ - float
 13. _lng_ - float
+14. _address_ - string
