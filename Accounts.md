@@ -44,6 +44,7 @@ Model describes fan account
 8. _lat_ - float
 10. _lng_ - float
 11. _genres_ - array of strings, each string could be: "rock", "pop", "jazz", "rap", (see full list in Genres route)
+12. _video_links_ - array of links to videos
  
 ## Fields for body of update methods
  
@@ -56,6 +57,7 @@ Model describes fan account
 7. _lat_ - float
 8. _lng_ - float
 9. _genres_ - array of strings, each string could be: "rock", "pop", "jazz", "rap", ... (see full list in Genres route)
+10. _video_links_ - array of links to videos
  
 ## Fields retrieved by get methods
  
@@ -71,14 +73,15 @@ Base fields:
 8. _updated_at_ - timestamp
 9. _followers_count_ - integer
 10. _following_count_ - integer
+11. _video_links_ - array of links to videos
  
 Extended fields:
  
-9. _bio_ - string
-10. _address_ - string
-11. _lat_ - float
-12. _lng_ - float
-13. _genres_ - array of strings, each string could be: "rock", "pop", "jazz", "rap", ... (see full list in Genres route)
+12. _bio_ - string
+13. _address_ - string
+14. _lat_ - float
+15. _lng_ - float
+16. _genres_ - array of strings, each string could be: "rock", "pop", "jazz", "rap", ... (see full list in Genres route)
  
 # Venue account
  
@@ -130,6 +133,7 @@ _end_date_ - date in format "dd.mm.yyy", optional
 _is_available_ - boolean, optional
 _price_ - integer, optional
 _booking_notice_ - string, could be "same_day", "one_day", "two_seven_days"
+30. _video_links_ - array of links to videos
  
 ## Fields for body of update methods
  
@@ -174,6 +178,7 @@ _end_date_ - date in format "dd.mm.yyy", optional
 _is_available_ - boolean, optional
 _price_ - integer, optional
 _booking_notice_ - string, optional, could be "same_day", "one_day", "two_seven_days"
+30. _video_links_ - array of links to videos
  
 ## Fields retrieved by get methods
  
@@ -189,41 +194,42 @@ Base fields:
 8. _updated_at_ - timestamp
 9. _followers_count_ - integer
 10. _following_count_ - integer
+11. _video_links_ - array of links to videos
  
 Extended fields:
  
-6. _address_ - string
-7. _lat_ - float
-8. _lng_ - float
-9. _description_ - string
-10. _phone_ - string
-11. _fax_ - string
-12. _bank_name_ - string
-13. _account_bank_number_ - string
-14. _account_bank_routing_number_ - string
-15. _capacity_ - integer
-16. _num_of_bathrooms_ - integer
-17. _min_age_ - integer
-18. _venue_type_ - string,could be "night_club", "concert_hall", "event_space", "theatre", "additional_room", "stadium_arena", "outdoor_space", "private_residence", "other"
-19. _has_bar_ - boolean
-20. _located_ - string, could be "indoors", "outdoors", "other_location"
-21. _dress_code_ - string
-22. _has_vr_ - boolean
-23. _audio_description_ - string
-24. _lighting_description_ - string
-25. _stage_description_ - string
-26. _emails_ - array of objects, each object has two fields:
+12. _address_ - string
+13. _lat_ - float
+14. _lng_ - float
+15. _description_ - string
+16. _phone_ - string
+17. _fax_ - string
+18. _bank_name_ - string
+19. _account_bank_number_ - string
+20. _account_bank_routing_number_ - string
+21. _capacity_ - integer
+22. _num_of_bathrooms_ - integer
+23. _min_age_ - integer
+24. _venue_type_ - string,could be "night_club", "concert_hall", "event_space", "theatre", "additional_room", "stadium_arena", "outdoor_space", "private_residence", "other"
+25. _has_bar_ - boolean
+26. _located_ - string, could be "indoors", "outdoors", "other_location"
+27. _dress_code_ - string
+28. _has_vr_ - boolean
+29. _audio_description_ - string
+20. _lighting_description_ - string
+31. _stage_description_ - string
+32. _emails_ - array of objects, each object has two fields:
 _name_ - string;
 _email_ - string
-27. _office_hours_ - array of objects, each object has 3 fields:
+33. _office_hours_ - array of objects, each object has 3 fields:
 _begin_time_ - time in format "hh:mm";
 _end_time_ - time in format "hh:mm";
 _day_ - string, could be "Sunday", "Monday", "Tuesday", ...
-28. _operating_hours_ - array of objects, each object has 3 fields:
+34. _operating_hours_ - array of objects, each object has 3 fields:
 _begin_time_ - time in format "hh:mm";
 _end_time_ - time in format "hh:mm";
 _day_ - string, could be "Sunday", "Monday", "Tuesday", ...
-29. _dates_ - array of objects, each object has 5 fields:
+35. _dates_ - array of objects, each object has 5 fields:
 _begin_date_ - date in format "dd.mm.yyyy";
 _end_date_ - date in format "dd.mm.yyy";
 _is_available_ - boolean;
@@ -249,6 +255,7 @@ Model describes artist account
 9. _lat_ - float (MUST be filled for search)
 10. _lng_ - float (MUST be filled for search)
 11. _address_ - string
+12. _video_links_ - array of links to videos
 
 ## Fields for body of update methods
  
@@ -262,6 +269,7 @@ Model describes artist account
 8. _lat_ - float
 9. _lng_ - float
 10. _address_ - string
+12. _video_links_ - array of links to videos
  
  
 ## Fields retrieved by get methods
@@ -278,12 +286,13 @@ Base fields:
 8. _updated_at_ - timestamp
 9. _followers_count_ - integer
 10. _following_count_ - integer
+11. _video_links_ - array of links to videos
  
 Extended fields:
  
-9. _about_ - string
-10. _genres_ - array of strings, each string could be: "rock", "pop", "jazz", "rap" ... (see full list in Genres route)
-11. _price_ - integer
-12. _lat_ - float
-13. _lng_ - float
-14. _address_ - string
+12. _about_ - string
+13. _genres_ - array of strings, each string could be: "rock", "pop", "jazz", "rap" ... (see full list in Genres route)
+14. _price_ - integer
+15. _lat_ - float
+16. _lng_ - float
+17. _address_ - string
