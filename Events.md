@@ -88,3 +88,17 @@ Model contains ticket
 9. _event_id_ - integer
 10. _type_ - string
 11. _category_ - string
+
+# Ticket
+ 
+## Description
+ 
+Model contains event updates
+ 
+## Fields retrieved by get methods
+ 
+1. _id_ - null
+2. _action_ - "add smth" | "update"
+3. _field_ - null | name of the updated field 
+4. _created_at_ - timestamp
+5. _type_ - type of the model "event" | "artist" | "venue"
