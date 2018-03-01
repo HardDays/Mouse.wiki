@@ -39,7 +39,7 @@ Model describes venue account
 14. _video_links_ - array of links to videos
 15. _genres_ - array of strings, each string could be: "rock", "pop", "jazz", "rap", ... (see full list in Genres route)
 
-# Fields for public venue only
+### Fields for public venue only
 16. _fax_ - string, optional
 17. _bank_name_ - string, optional
 18. _account_bank_number_ - string, optional
