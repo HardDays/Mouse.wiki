@@ -35,20 +35,6 @@ Model describes artist account
 10. _lng_ - float (MUST be filled for search)
 11. _address_ - string
 12. _video_links_ - array of links to videos
-
-## Fields for body of update methods
- 
-1. _user_name_ - string
-2. _display_name_ - string
-3. _phone_ - string
-4. _image_ - string, base64 of image
-5. _about_ - string
-6. _genres_ - array of strings, each string could be: "rock", "pop", "jazz", "rap", ... (see full list in Genres route)
-7. _price_ - integer
-8. _lat_ - float
-9. _lng_ - float
-10. _address_ - string
-12. _video_links_ - array of links to videos
  
  
 ## Fields retrieved by get methods
