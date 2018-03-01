@@ -1,0 +1,77 @@
+# Table of contents:
+* [Home](https://github.com/HardDays/Mouse/wiki)
+* [Errors](https://github.com/HardDays/Mouse/wiki/Errors)
+* [Phone Validation](https://github.com/HardDays/Mouse/wiki/Phone-Validation)
+* [User and Token](https://github.com/HardDays/Mouse/wiki/User-and-Token)
+* [Fan account](https://github.com/HardDays/Mouse/wiki/Fan-account)
+* [Venue account](https://github.com/HardDays/Mouse/wiki/Venue-account)
+* [Artist account](#artist-account)
+  * [Description](#description-2)
+  * [Fields for body of create methods](#fields-for-body-of-create-methods-2)
+  * [Fields for body of update methods](#fields-for-body-of-update-methods-2)
+  * [Fields retrieved by get methods](#fields-retrieved-by-get-methods-2)
+* [Image](https://github.com/HardDays/Mouse/wiki/Image)
+* [Genre](https://github.com/HardDays/Mouse/wiki/Genre)
+* [Events](https://github.com/HardDays/Mouse/wiki/Events)
+* [Comment](https://github.com/HardDays/Mouse/wiki/Comment)
+
+# Artist account
+ 
+## Description
+ 
+Model describes artist account
+ 
+## Fields for body of create methods
+ 
+1. _user_name_ - string
+2. _display_name_ - string
+3. _phone_ - string
+4. _image_ - string, base64 of image
+5. _account_type_ - string, equals to "artist"
+6. _about_ - string
+7. _genres_ - array of strings, each string could be: "rock", "pop", "jazz", "rap", ... (see full list in Genres route)
+8. _price_ - integer
+9. _lat_ - float (MUST be filled for search)
+10. _lng_ - float (MUST be filled for search)
+11. _address_ - string
+12. _video_links_ - array of links to videos
+
+## Fields for body of update methods
+ 
+1. _user_name_ - string
+2. _display_name_ - string
+3. _phone_ - string
+4. _image_ - string, base64 of image
+5. _about_ - string
+6. _genres_ - array of strings, each string could be: "rock", "pop", "jazz", "rap", ... (see full list in Genres route)
+7. _price_ - integer
+8. _lat_ - float
+9. _lng_ - float
+10. _address_ - string
+12. _video_links_ - array of links to videos
+ 
+ 
+## Fields retrieved by get methods
+ 
+Base fields:
+ 
+1. _id_ - integer
+2. _user_name_ - string
+3. _display_name_ - string
+4. _phone_ - string
+5. _image_id_ - integer
+6. _account_type_ - string, equals to "artist"
+7. _created_at_ - timestamp
+8. _updated_at_ - timestamp
+9. _followers_count_ - integer
+10. _following_count_ - integer
+11. _video_links_ - array of links to videos
+ 
+Extended fields:
+ 
+12. _about_ - string
+13. _genres_ - array of strings, each string could be: "rock", "pop", "jazz", "rap" ... (see full list in Genres route)
+14. _price_ - integer
+15. _lat_ - float
+16. _lng_ - float
+17. _address_ - string
