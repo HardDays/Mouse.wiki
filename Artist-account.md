@@ -35,6 +35,13 @@ Model describes artist account
 10. _lng_ - float (MUST be filled for search)
 11. _address_ - string
 12. _video_links_ - array of links to videos
+13. _is_price_private_ - boolean 
+14. _technical_rider_ - string
+15. _stage_rider_ - string 
+16. _backstage_rider_ - string
+17. _first_name_ - string
+18. _last_name- - string
+19. _hospitality_ - string
  
  
 ## Fields retrieved by get methods
@@ -61,3 +68,10 @@ Extended fields:
 15. _lat_ - float
 16. _lng_ - float
 17. _address_ - string
+18. _is_price_private_ - boolean 
+19. _technical_rider_ - string
+20. _stage_rider_ - string 
+21. _backstage_rider_ - string
+22. _first_name_ - string
+23. _last_name- - string
+24. _hospitality_ - string
