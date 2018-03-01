@@ -33,84 +33,44 @@ Model describes venue account
 8. _lng_ - float, optional, should be address or lat with lng only, or nothing
 9. _description_ - string, optional
 10. _phone_ - string, optional
-11. _fax_ - string, optional
-12. _bank_name_ - string, optional
-13. _account_bank_number_ - string, optional
-14. _account_bank_routing_number_ - string, optional
-15. _capacity_ - integer, optional, should be greater than zero
-16. _num_of_bathrooms_ - integer, optional, should be greater or equal to zero
-17. _min_age_ - integer, optional, should be greater than zero
-18. _venue_type_ - string, optional, could be "night_club", "concert_hall", "event_space", "theatre", "additional_room", "stadium_arena", "outdoor_space", "private_residence", "other"
-19. _has_bar_ - boolean, optional
-20. _located_ - string, optional, could be "indoors", "outdoors", "other_location"
-21. _dress_code_ - string, optional
-22. _has_vr_ - boolean, optional
-23. _audio_description_ - string, optional
-24. _lighting_description_ - string, optional
-25. _stage_description_ - string, optional
-26. _emails_ - array of objects, each object has two fields:
+11. _capacity_ - integer, optional, should be greater than zero
+12. _has_vr_ - boolean, optional
+13. _venue_type_ - string, optional, could be "private_residence", "public_venue"
+14. _video_links_ - array of links to videos
+15. _genres_ - array of strings, each string could be: "rock", "pop", "jazz", "rap", ... (see full list in Genres route)
+
+# Fields for public venue only
+16. _fax_ - string, optional
+17. _bank_name_ - string, optional
+18. _account_bank_number_ - string, optional
+19. _account_bank_routing_number_ - string, optional
+20. _num_of_bathrooms_ - integer, optional, should be greater or equal to zero
+21. _min_age_ - integer, optional, should be greater than zero
+22. _has_bar_ - boolean, optional
+23. _located_ - string, optional, could be "indoors", "outdoors", "other_location"
+24. _type_of_sace_ - string, optional, could be "night_club", "concert_hall", "event_space", "theatre", "additional_room", "stadium_arena", "outdoor_space", "other"
+25. _price_ - integer, optional (needed for search)
+26. _dress_code_ - string, optional
+27. _audio_description_ - string, optional
+28. _lighting_description_ - string, optional
+29. _stage_description_ - string, optional
+30. _emails_ - array of objects, each object has two fields:
 _name_ - string, optional
 _email_ - string, optional
-27. _office_hours_ - array of objects, each object has 3 fields:
+31. _office_hours_ - array of objects, each object has 3 fields:
 _begin_time_ - time in format "hh:mm", optional
 _end_time_ - time in format "hh:mm", optional
 _day_ - string, could be "Sunday", "Monday", "Tuesday", ...
-28. _operating_hours_ - array of objects, each object has 3 fields:
+32. _operating_hours_ - array of objects, each object has 3 fields:
 _begin_time_ - time in format "hh:mm", optional
 _end_time_ - time in format "hh:mm", optional
 _day_ - string, could be "Sunday", "Monday", "Tuesday", ...
-29. _dates_ - array of objects, each object has 5 fields:
+33. _dates_ - array of objects, each object has 5 fields:
 _begin_date_ - date in format "dd.mm.yyyy", optional
 _end_date_ - date in format "dd.mm.yyy", optional
 _is_available_ - boolean, optional
 _price_ - integer, optional
 _booking_notice_ - string, could be "same_day", "one_day", "two_seven_days"
-30. _video_links_ - array of links to videos
- 
-## Fields for body of update methods
- 
-1. _user_name_ - string, not empty
-2. _display_name_ - string, optional
-3. _phone_ - string, optional
-4. _image_ - string, base64 of image, optional
-6. _address_ - string, optional, should be address or lat with lng only, or nothing
-7. _lat_ - float, optional, should be address or lat with lng only, or nothing
-8. _lng_ - float, optional, should be address or lat with lng only, or nothing
-9. _description_ - string, optional
-10. _phone_ - string, optional
-11. _fax_ - string, optional
-12. _bank_name_ - string, optional
-13. _account_bank_number_ - string, optional
-14. _account_bank_routing_number_ - string, optional
-15. _capacity_ - integer, optional
-16. _num_of_bathrooms_ - integer, optional, should be greater or equal to zero
-17. _min_age_ - integer, optional, should be greater than zero
-18. _venue_type_ - string, optional, could be "night_club", "concert_hall", "event_space", "theatre", "additional_room", "stadium_arena", "outdoor_space", "private_residence", "other"
-19. _has_bar_ - boolean, optional
-20. _located_ - string, optional, could be "indoors", "outdoors", "other_location"
-21. _dress_code_ - string, optional
-22. _has_vr_ - boolean, optional
-23. _audio_description_ - string, optional
-24. _lighting_description_ - string, optional
-25. _stage_description_ - string, optional
-26. _emails_ - array of objects, optional, each object has two fields:
-_name_ - string, optional
-_email_ - string, optional
-27. _office_hours_ - array of objects, optional, each object has 3 fields:
-_begin_time_ - time in format "hh:mm", optional
-_end_time_ - time in format "hh:mm", optional
-_day_ - string, could be "Sunday", "Monday", "Tuesday", ...
-28. _operating_hours_ - array of objects, optional, each object has 3 fields:
-_begin_time_ - time in format "hh:mm", optional
-_end_time_ - time in format "hh:mm", optional
-_day_ - string, could be "Sunday", "Monday", "Tuesday", ...
-29. _dates_ - array of objects, optional, each object has 5 fields:
-_begin_date_ - date in format "dd.mm.yyyy", optional
-_end_date_ - date in format "dd.mm.yyy", optional
-_is_available_ - boolean, optional
-_price_ - integer, optional
-_booking_notice_ - string, optional, could be "same_day", "one_day", "two_seven_days"
-30. _video_links_ - array of links to videos
  
 ## Fields retrieved by get methods
  
@@ -167,3 +127,6 @@ _end_date_ - date in format "dd.mm.yyy";
 _is_available_ - boolean;
 _price_ - integer;
 _booking_notice_ - string, could be "same_day", "one_day", "two_seven_days"
+36. _genres_ - array of strings, each string could be: "rock", "pop", "jazz", "rap", ... (see full list in Genres route)
+37. _price_ - integer
+
