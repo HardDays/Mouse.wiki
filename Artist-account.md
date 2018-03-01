@@ -42,6 +42,7 @@ Model describes artist account
 17. _first_name_ - string
 18. _last_name- - string
 19. _hospitality_ - string
+20. _audio_links_ - array of links to audios
  
  
 ## Fields retrieved by get methods
@@ -75,3 +76,4 @@ Extended fields:
 22. _first_name_ - string
 23. _last_name- - string
 24. _hospitality_ - string
+25. _audio_links_ - array of links to audios
