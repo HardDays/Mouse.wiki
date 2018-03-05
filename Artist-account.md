@@ -43,6 +43,7 @@ Model describes artist account
 18. _last_name- - string
 19. _hospitality_ - string
 20. _audio_links_ - array of links to audios
+21. _available_dates_ - array of available dates objects [{'begin_date': '', 'end_date': '', {...}]
  
  
 ## Fields retrieved by get methods
@@ -77,3 +78,4 @@ Extended fields:
 23. _last_name- - string
 24. _hospitality_ - string
 25. _audio_links_ - array of links to audios
+26. _available_dates_ - array of available dates objects [{'begin_date': '', 'end_date': '', {...}]
