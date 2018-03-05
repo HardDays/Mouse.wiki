@@ -44,6 +44,13 @@ Model describes artist account
 19. _hospitality_ - string
 20. _audio_links_ - array of links to audios
 21. _available_dates_ - array of available dates objects [{'begin_date': '', 'end_date': '', {...}]
+22. _facebook_ - string
+23. _twitter_ - string
+24. _instagram_ - string
+25. _snapchat_ - string
+26. _spotify_ - string
+27. _soundcloud_ - string
+28. _youtube_ - string
  
  
 ## Fields retrieved by get methods
@@ -79,3 +86,10 @@ Extended fields:
 24. _hospitality_ - string
 25. _audio_links_ - array of links to audios
 26. _available_dates_ - array of available dates objects [{'begin_date': '', 'end_date': '', {...}]
+27. _facebook_ - string
+28. _twitter_ - string
+29. _instagram_ - string
+30. _snapchat_ - string
+31. _spotify_ - string
+32. _soundcloud_ - string
+33. _youtube_ - string
