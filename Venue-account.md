@@ -36,7 +36,7 @@ Model describes venue account
 11. _capacity_ - integer, optional, should be greater than zero
 12. _has_vr_ - boolean, optional
 13. _venue_type_ - string, optional, could be "private_residence", "public_venue"
-14. _video_links_ - array of links to videos
+14. _venue_video_links_ - array of links to videos
 15. _genres_ - array of strings, each string could be: "rock", "pop", "jazz", "rap", ... (see full list in Genres route)
 
 ### Fields for public venue only
@@ -86,10 +86,10 @@ Base fields:
 8. _updated_at_ - timestamp
 9. _followers_count_ - integer
 10. _following_count_ - integer
-11. _video_links_ - array of links to videos
  
 Extended fields:
- 
+
+11. _video_links_ - array of links to videos
 12. _address_ - string
 13. _lat_ - float
 14. _lng_ - float
