@@ -33,7 +33,7 @@ Model describes artist account
 8. _lat_ - float (MUST be filled for search)
 9. _lng_ - float (MUST be filled for search)
 10. _preferred_address_ - string
-11. _video_links_ - array of video links objects: [{'name': '', 'album_name': '', 'link': ''}, {...}]
+11. _artist_video_links_ - array of video links objects: [{'name': '', 'album_name': '', 'link': ''}, {...}]
 12. _first_name_ - string
 13. _last_name- - string
 14. _stage_name_ - string
@@ -87,10 +87,10 @@ Base fields:
 8. _updated_at_ - timestamp
 9. _followers_count_ - integer
 10. _following_count_ - integer
-11. _video_links_ - array of links to videos
  
 Extended fields:
- 
+
+11. _videos_ - array of links to videos 
 12. _about_ - string
 13. _genres_ - array of strings, each string could be: "rock", "pop", "jazz", "rap", ... (see full list in Genres route)
 14. _lat_ - float (MUST be filled for search)
