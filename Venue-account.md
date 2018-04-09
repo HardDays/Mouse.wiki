@@ -38,34 +38,35 @@ Model describes venue account
 13. _venue_type_ - string, optional, could be "private_residence", "public_venue"
 14. _venue_video_links_ - array of links to videos
 15. _genres_ - array of strings, each string could be: "rock", "pop", "jazz", "rap", ... (see full list in Genres route)
+16. _ve_capacity_ - integer
 
 ### Fields for public venue only
-16. _fax_ - string, optional
-17. _bank_name_ - string, optional
-18. _account_bank_number_ - string, optional
-19. _account_bank_routing_number_ - string, optional
-20. _num_of_bathrooms_ - integer, optional, should be greater or equal to zero
-21. _min_age_ - integer, optional, should be greater than zero
-22. _has_bar_ - boolean, optional
-23. _located_ - string, optional, could be "indoors", "outdoors", "other_location"
-24. _type_of_sace_ - string, optional, could be "night_club", "concert_hall", "event_space", "theatre", "additional_room", "stadium_arena", "outdoor_space", "other"
-25. _price_ - integer, optional (needed for search)
-26. _dress_code_ - string, optional
-27. _audio_description_ - string, optional
-28. _lighting_description_ - string, optional
-29. _stage_description_ - string, optional
-30. _emails_ - array of objects, each object has two fields:
+17. _fax_ - string, optional
+18. _bank_name_ - string, optional
+19. _account_bank_number_ - string, optional
+20. _account_bank_routing_number_ - string, optional
+21. _num_of_bathrooms_ - integer, optional, should be greater or equal to zero
+22. _min_age_ - integer, optional, should be greater than zero
+23. _has_bar_ - boolean, optional
+24. _located_ - string, optional, could be "indoors", "outdoors", "other_location"
+25. _type_of_sace_ - string, optional, could be "night_club", "concert_hall", "event_space", "theatre", "additional_room", "stadium_arena", "outdoor_space", "other"
+26. _price_ - integer, optional (needed for search)
+27. _dress_code_ - string, optional
+28. _audio_description_ - string, optional
+29. _lighting_description_ - string, optional
+30. _stage_description_ - string, optional
+31. _emails_ - array of objects, each object has two fields:
 _name_ - string, optional
 _email_ - string, optional
-31. _office_hours_ - array of objects, each object has 3 fields:
+32. _office_hours_ - array of objects, each object has 3 fields:
 _begin_time_ - time in format "hh:mm", optional
 _end_time_ - time in format "hh:mm", optional
 _day_ - string, could be "Sunday", "Monday", "Tuesday", ...
-32. _operating_hours_ - array of objects, each object has 3 fields:
+33. _operating_hours_ - array of objects, each object has 3 fields:
 _begin_time_ - time in format "hh:mm", optional
 _end_time_ - time in format "hh:mm", optional
 _day_ - string, could be "Sunday", "Monday", "Tuesday", ...
-33. _dates_ - array of objects, each object has 5 fields:
+34. _dates_ - array of objects, each object has 5 fields:
 _begin_date_ - date in format "dd.mm.yyyy", optional
 _end_date_ - date in format "dd.mm.yyy", optional
 _is_available_ - boolean, optional
@@ -110,23 +111,24 @@ Extended fields:
 29. _audio_description_ - string
 20. _lighting_description_ - string
 31. _stage_description_ - string
-32. _emails_ - array of objects, each object has two fields:
+32. _ve_capacity_ - integer
+33. _emails_ - array of objects, each object has two fields:
 _name_ - string;
 _email_ - string
-33. _office_hours_ - array of objects, each object has 3 fields:
+34. _office_hours_ - array of objects, each object has 3 fields:
 _begin_time_ - time in format "hh:mm";
 _end_time_ - time in format "hh:mm";
 _day_ - string, could be "Sunday", "Monday", "Tuesday", ...
-34. _operating_hours_ - array of objects, each object has 3 fields:
+35. _operating_hours_ - array of objects, each object has 3 fields:
 _begin_time_ - time in format "hh:mm";
 _end_time_ - time in format "hh:mm";
 _day_ - string, could be "Sunday", "Monday", "Tuesday", ...
-35. _dates_ - array of objects, each object has 5 fields:
+36. _dates_ - array of objects, each object has 5 fields:
 _begin_date_ - date in format "dd.mm.yyyy";
 _end_date_ - date in format "dd.mm.yyy";
 _is_available_ - boolean;
 _price_ - integer;
 _booking_notice_ - string, could be "same_day", "one_day", "two_seven_days"
-36. _genres_ - array of strings, each string could be: "rock", "pop", "jazz", "rap", ... (see full list in Genres route)
-37. _price_ - integer
+37. _genres_ - array of strings, each string could be: "rock", "pop", "jazz", "rap", ... (see full list in Genres route)
+38. _price_ - integer
 
